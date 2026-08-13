@@ -1,0 +1,20 @@
+{
+    "test":{
+        "repeats": 4,
+        "data_rate": 100,
+        "runs":[
+            {
+                "normal_force": [100],
+                "angle": [10,50],
+                "interpolate": true,
+                "speed": [50]
+            }
+        ]
+    },
+    "system": {
+        "displayResult": 0,
+        "LoRaEnable": true,
+        "debug": false,
+	"saveData": true
+    }
+}
